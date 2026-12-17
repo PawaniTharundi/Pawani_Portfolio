@@ -11,7 +11,25 @@
       href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500&display=swap"
       rel="stylesheet"
     />
-  </head>
+  <style>
+    .hero { isolation: isolate; }
+    .hero-signals {
+      position: absolute; inset: 0; width: 100%; height: 100%;
+      pointer-events: none; z-index: -1;
+    }
+    .hero-signals .signal {
+      stroke-width: 2; stroke-dasharray: 4 116;
+      animation: traceSignal linear infinite;
+    }
+    @keyframes traceSignal {
+      0% { stroke-dashoffset: 5; opacity: 0; }
+      12%, 76% { opacity: .55; }
+      92%, 100% { stroke-dashoffset: -101; opacity: 0; }
+    }
+    @media (max-width: 900px) { .hero-signals { opacity: .48; } }
+    @media (prefers-reduced-motion: reduce) { .hero-signals .signal { display: none; } }
+  </style>
+</head>
   <body>
     <!-- HEADER / NAV-->
     <header>
@@ -30,6 +48,63 @@
 
     <!--HERO SECTION -->
     <section class="hero">
+      <svg class="hero-signals" aria-hidden="true" focusable="false" viewBox="0 0 1500 540" preserveAspectRatio="none" fill="none" stroke-linecap="round">
+        <g stroke="#91d4ff">
+          <path d="M-10 68H93L150 125H187" opacity=".13"/>
+          <circle cx="187" cy="125" r="3" opacity=".32"/>
+          <path class="signal" d="M-10 68H93L150 125H187" pathLength="100" style="animation-duration:10s;animation-delay:-0s"/>
+        </g>
+        <g stroke="#ff829b">
+          <path d="M-10 92H79L130 143V217" opacity=".13"/>
+          <circle cx="130" cy="217" r="3" opacity=".32"/>
+          <path class="signal" d="M-10 92H79L130 143V217" pathLength="100" style="animation-duration:11s;animation-delay:-7s"/>
+        </g>
+        <g stroke="#91d4ff">
+          <path d="M65 550V433L184 314V268" opacity=".13"/>
+          <circle cx="184" cy="268" r="3" opacity=".32"/>
+          <path class="signal" d="M65 550V433L184 314V268" pathLength="100" style="animation-duration:12s;animation-delay:-3s"/>
+        </g>
+        <g stroke="#91d4ff">
+          <path d="M-10 476H63L165 374H215" opacity=".13"/>
+          <circle cx="215" cy="374" r="3" opacity=".32"/>
+          <path class="signal" d="M-10 476H63L165 374H215" pathLength="100" style="animation-duration:13s;animation-delay:-10s"/>
+        </g>
+        <g stroke="#91d4ff">
+          <path d="M740 -5V32L800 92H937L982 137V194" opacity=".13"/>
+          <circle cx="982" cy="194" r="3" opacity=".32"/>
+          <path class="signal" d="M740 -5V32L800 92H937L982 137V194" pathLength="100" style="animation-duration:14s;animation-delay:-6s"/>
+        </g>
+        <g stroke="#ff829b">
+          <path d="M1120 -5L1044 71H930" opacity=".13"/>
+          <circle cx="930" cy="71" r="3" opacity=".32"/>
+          <path class="signal" d="M1120 -5L1044 71H930" pathLength="100" style="animation-duration:10s;animation-delay:-2s"/>
+        </g>
+        <g stroke="#91d4ff">
+          <path d="M710 550L797 463H890L960 393V325" opacity=".13"/>
+          <circle cx="960" cy="325" r="3" opacity=".32"/>
+          <path class="signal" d="M710 550L797 463H890L960 393V325" pathLength="100" style="animation-duration:11s;animation-delay:-9s"/>
+        </g>
+        <g stroke="#ff829b">
+          <path d="M849 550V514L918 445H1025" opacity=".13"/>
+          <circle cx="1025" cy="445" r="3" opacity=".32"/>
+          <path class="signal" d="M849 550V514L918 445H1025" pathLength="100" style="animation-duration:12s;animation-delay:-5s"/>
+        </g>
+        <g stroke="#91d4ff">
+          <path d="M1510 287H1449L1350 386H1298" opacity=".13"/>
+          <circle cx="1298" cy="386" r="3" opacity=".32"/>
+          <path class="signal" d="M1510 287H1449L1350 386H1298" pathLength="100" style="animation-duration:13s;animation-delay:-1s"/>
+        </g>
+        <g stroke="#ff829b">
+          <path d="M1510 320H1465L1380 405V472" opacity=".13"/>
+          <circle cx="1380" cy="472" r="3" opacity=".32"/>
+          <path class="signal" d="M1510 320H1465L1380 405V472" pathLength="100" style="animation-duration:14s;animation-delay:-8s"/>
+        </g>
+        <g stroke="#91d4ff">
+          <path d="M1510 86H1432L1373 27H1290" opacity=".13"/>
+          <circle cx="1290" cy="27" r="3" opacity=".32"/>
+          <path class="signal" d="M1510 86H1432L1373 27H1290" pathLength="100" style="animation-duration:10s;animation-delay:-4s"/>
+        </g>
+      </svg>
       <div class="hero-content">
         <p class="hero-tag">
           Computer Science Undergraduate @ University of Westminster
@@ -144,7 +219,7 @@
           <h3>Quick Facts</h3>
           <ul class="facts-list">
             <li><strong>University:</strong> Westminster, London</li>
-            <li><strong>Level:</strong> Year 2 (Level 5)</li>
+            <li><strong>Level:</strong> Level 5 completed</li>
             <li><strong>Speciality:</strong> Full-Stack &amp; ML</li>
             <li><strong>Location:</strong> Panadura, Sri Lanka</li>
             <li><strong>IEEE Member:</strong> IIT Chapter</li>
@@ -152,7 +227,7 @@
         </div>
 
         <div class="card sidebar-card">
-          <h3>Languages</h3>
+          <h3>Languages &amp; Literacy</h3>
           <div class="lang-bar">
             <span>Sinhala</span>
             <div class="bar">
@@ -175,5 +250,37 @@
       <p>&copy; 2026 Medagamage Pawani Tharundi. All rights reserved.</p>
       <p class="footer-sub">BSc Computer Science · University of Westminster</p>
     </footer>
-  </body>
+  <script>
+(() => {
+  if (!Element.prototype.animate || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  let delay = 80;
+  for (const el of document.querySelectorAll('.hero-title, .hero-sub')) {
+    const step = el.matches('h1') ? 49 : 17;
+    const visual = document.createElement('span');
+    visual.setAttribute('aria-hidden', 'true');
+    visual.innerHTML = el.innerHTML;
+    const walker = document.createTreeWalker(visual, NodeFilter.SHOW_TEXT);
+    const nodes = [];
+    while (walker.nextNode()) nodes.push(walker.currentNode);
+    const original = document.createElement('span');
+    original.style.cssText = 'position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)';
+    original.append(...el.childNodes);
+    el.append(original, visual);
+    for (const node of nodes) {
+      const part = document.createDocumentFragment();
+      for (const char of node.data.replace(/\s+/g, ' ')) {
+        if (char === ' ') { part.append(' '); continue; }
+        const letter = document.createElement('span');
+        letter.textContent = char;
+        part.append(letter);
+        letter.animate([{opacity:0}, {opacity:1}], {duration:85, delay, fill:'backwards'});
+        delay += step;
+      }
+      node.replaceWith(part);
+      delay += 55;
+    }
+    delay += 100;
+  }
+})();
+</script></body>
 </html>

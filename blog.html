@@ -107,7 +107,28 @@
           </p>
         </article>
 
-        <!--  BLOG POST 2  -->
+        <article class="card blog-post" id="propertynest" style="scroll-margin-top:120px">
+          <div class="post-meta">
+            <span class="post-category">React Project</span>
+            <time datetime="2026">2026</time>
+          </div>
+          <h2>PropertyNest — Finding a Home with React</h2>
+          <p>I built <strong>PropertyNest</strong> to help people narrow down property listings and keep track of homes they want to revisit. A visitor can set a budget, choose a bedroom range and save promising listings in one place.</p>
+          <h3>How the search works</h3>
+          <ul class="blog-list">
+            <li>🔎 <strong>Search filters</strong> — Choose a price range and a minimum or maximum number of bedrooms.</li>
+            <li>🏠 <strong>Property details</strong> — Browse photos and check each home’s location on an embedded Google map.</li>
+            <li>⭐ <strong>Favourites</strong> — Drag listings into a shortlist and revisit it later in the same browser.</li>
+          </ul>
+          <h3>How I built it</h3>
+          <p>I split the search form, property listings and favourites into reusable React components. React Router handles navigation between views. I kept the favourites in shared React state and saved them in local storage so the shortlist survives a page refresh.</p>
+          <div class="tech-tags">
+            <span>React.js</span><span>JavaScript</span><span>React Router</span>
+            <span>React DnD</span><span>Vite</span><span>HTML &amp; CSS</span>
+          </div>
+        </article>
+
+        <!-- BLOG POST 3 -->
         <article class="card blog-post">
           <div class="post-meta">
             <span class="post-category">Personal Project</span>
@@ -173,17 +194,6 @@
         <section class="card">
           <h2>Other Projects</h2>
           <div class="project-list">
-            <div class="project-item">
-              <h3>PropertyNest Website</h3>
-              <p>
-                Responsive property listing website with reusable React
-                components. (2026)
-              </p>
-              <div class="tech-tags small-tags">
-                <span>React.js</span><span>HTML</span><span>CSS</span>
-              </div>
-            </div>
-
             <div class="project-item">
               <h3>Theatre Seat Booking System</h3>
               <p>

@@ -24,7 +24,15 @@
 
 body {
   font-family: "DM Sans", sans-serif;
-  background-color: var(--light-bg);
+  background-color: #e3eaf4;
+  background-image:
+    url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22360%22%20height%3D%22360%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%3E%3Cpath%20d%3D%22M0%2072H96L144%20120H264%22%20stroke%3D%22%23193f70%22%20opacity%3D%22.15%22%20stroke-width%3D%221.2%22/%3E%3Cpath%20d%3D%22M0%2096H84L132%20144H192L240%20192V264%22%20stroke%3D%22%23193f70%22%20opacity%3D%22.15%22%20stroke-width%3D%221.2%22/%3E%3Cpath%20d%3D%22M48%200V24L72%2048H168L192%2072H264%22%20stroke%3D%22%23193f70%22%20opacity%3D%22.15%22%20stroke-width%3D%221.2%22/%3E%3Cpath%20d%3D%22M120%20360V288L168%20240V192%22%20stroke%3D%22%23193f70%22%20opacity%3D%22.15%22%20stroke-width%3D%221.2%22/%3E%3Cpath%20d%3D%22M0%20312H48L96%20264V216L72%20192H0%22%20stroke%3D%22%23193f70%22%20opacity%3D%22.15%22%20stroke-width%3D%221.2%22/%3E%3Cpath%20d%3D%22M360%2048H312L288%2072V144L336%20192H360%22%20stroke%3D%22%23193f70%22%20opacity%3D%22.15%22%20stroke-width%3D%221.2%22/%3E%3Cpath%20d%3D%22M360%20264H312L264%20312H192L168%20336V360%22%20stroke%3D%22%23193f70%22%20opacity%3D%22.15%22%20stroke-width%3D%221.2%22/%3E%3Cpath%20d%3D%22M360%20288H324L276%20336H240%22%20stroke%3D%22%23193f70%22%20opacity%3D%22.15%22%20stroke-width%3D%221.2%22/%3E%3Cpath%20d%3D%22M312%200V24%22%20stroke%3D%22%23193f70%22%20opacity%3D%22.15%22%20stroke-width%3D%221.2%22/%3E%3Cpath%20d%3D%22M48%20360V336%22%20stroke%3D%22%23193f70%22%20opacity%3D%22.15%22%20stroke-width%3D%221.2%22/%3E%3Cpath%20d%3D%22M0%20264H24L48%20240%22%20stroke%3D%22%23193f70%22%20opacity%3D%22.15%22%20stroke-width%3D%221.2%22/%3E%3Cpath%20d%3D%22M360%2072H336%22%20stroke%3D%22%23193f70%22%20opacity%3D%22.15%22%20stroke-width%3D%221.2%22/%3E%3Cpath%20d%3D%22M360%2096H324V120%22%20stroke%3D%22%23193f70%22%20opacity%3D%22.15%22%20stroke-width%3D%221.2%22/%3E%3Cpath%20d%3D%22M0%20288H36L72%20252%22%20stroke%3D%22%23193f70%22%20opacity%3D%22.15%22%20stroke-width%3D%221.2%22/%3E%3Cpath%20d%3D%22M120%200V12%22%20stroke%3D%22%23193f70%22%20opacity%3D%22.15%22%20stroke-width%3D%221.2%22/%3E%3Cpath%20d%3D%22M168%200V12%22%20stroke%3D%22%23193f70%22%20opacity%3D%22.15%22%20stroke-width%3D%221.2%22/%3E%3Ccircle%20cx%3D%22264%22%20cy%3D%22120%22%20r%3D%223.3%22%20fill%3D%22%23e4edf8%22%20stroke%3D%22%23e94560%22%20stroke-width%3D%221.6%22%20opacity%3D%22.45%22/%3E%3Ccircle%20cx%3D%22240%22%20cy%3D%22264%22%20r%3D%223.3%22%20fill%3D%22%23e4edf8%22%20stroke%3D%22%2323527d%22%20stroke-width%3D%221.6%22%20opacity%3D%22.45%22/%3E%3Ccircle%20cx%3D%22264%22%20cy%3D%2272%22%20r%3D%223.3%22%20fill%3D%22%23e4edf8%22%20stroke%3D%22%2323527d%22%20stroke-width%3D%221.6%22%20opacity%3D%22.45%22/%3E%3Ccircle%20cx%3D%22168%22%20cy%3D%22192%22%20r%3D%223.3%22%20fill%3D%22%23e4edf8%22%20stroke%3D%22%2323527d%22%20stroke-width%3D%221.6%22%20opacity%3D%22.45%22/%3E%3Ccircle%20cx%3D%22240%22%20cy%3D%22336%22%20r%3D%223.3%22%20fill%3D%22%23e4edf8%22%20stroke%3D%22%23e94560%22%20stroke-width%3D%221.6%22%20opacity%3D%22.45%22/%3E%3Ccircle%20cx%3D%22312%22%20cy%3D%2224%22%20r%3D%223.3%22%20fill%3D%22%23e4edf8%22%20stroke%3D%22%2323527d%22%20stroke-width%3D%221.6%22%20opacity%3D%22.45%22/%3E%3Ccircle%20cx%3D%2248%22%20cy%3D%22336%22%20r%3D%223.3%22%20fill%3D%22%23e4edf8%22%20stroke%3D%22%2323527d%22%20stroke-width%3D%221.6%22%20opacity%3D%22.45%22/%3E%3Ccircle%20cx%3D%2248%22%20cy%3D%22240%22%20r%3D%223.3%22%20fill%3D%22%23e4edf8%22%20stroke%3D%22%2323527d%22%20stroke-width%3D%221.6%22%20opacity%3D%22.45%22/%3E%3Ccircle%20cx%3D%22336%22%20cy%3D%2272%22%20r%3D%223.3%22%20fill%3D%22%23e4edf8%22%20stroke%3D%22%23e94560%22%20stroke-width%3D%221.6%22%20opacity%3D%22.45%22/%3E%3Ccircle%20cx%3D%22324%22%20cy%3D%22120%22%20r%3D%223.3%22%20fill%3D%22%23e4edf8%22%20stroke%3D%22%2323527d%22%20stroke-width%3D%221.6%22%20opacity%3D%22.45%22/%3E%3Ccircle%20cx%3D%2272%22%20cy%3D%22252%22%20r%3D%223.3%22%20fill%3D%22%23e4edf8%22%20stroke%3D%22%2323527d%22%20stroke-width%3D%221.6%22%20opacity%3D%22.45%22/%3E%3Ccircle%20cx%3D%22120%22%20cy%3D%2212%22%20r%3D%223.3%22%20fill%3D%22%23e4edf8%22%20stroke%3D%22%2323527d%22%20stroke-width%3D%221.6%22%20opacity%3D%22.45%22/%3E%3Ccircle%20cx%3D%22168%22%20cy%3D%2212%22%20r%3D%223.3%22%20fill%3D%22%23e4edf8%22%20stroke%3D%22%23e94560%22%20stroke-width%3D%221.6%22%20opacity%3D%22.45%22/%3E%3C/svg%3E"),
+    radial-gradient(circle, rgba(15,52,96,.13) 1px, transparent 1.1px),
+    radial-gradient(ellipse at 100% 12%, rgba(233,69,96,.085), transparent 48%),
+    linear-gradient(125deg, #d4dfef, #edf1f8 52%, #d9e4f2);
+  background-size: 360px 360px, 24px 24px, cover, cover;
+  background-attachment: fixed;
+  isolation: isolate;
   color: var(--text);
   line-height: 1.75;
   font-size: 1rem;
@@ -1186,4 +1194,72 @@ p {
     order: -1;
     margin: 0 auto;
   }
+}
+
+/* Floating circuit signals stay behind the portfolio. */
+@media (prefers-reduced-motion: no-preference) {
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: -1;
+    background: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22360%22%20height%3D%22360%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%3E%3Cstyle%3E%40keyframes%20flow%7Bfrom%7Bstroke-dashoffset%3A24%7Dto%7Bstroke-dashoffset%3A-600%7D%7D%3C/style%3E%3Cpath%20d%3D%22M0%2072H96L144%20120H264%22%20stroke%3D%22%23ef4968%22%20opacity%3D%22.56%22%20stroke-width%3D%222.5%22%20stroke-dasharray%3D%2215%20650%22%20style%3D%22animation%3Aflow%2010s%20linear%20-0.0s%20infinite%22/%3E%3Cpath%20d%3D%22M120%20360V288L168%20240V192%22%20stroke%3D%22%232777aa%22%20opacity%3D%22.56%22%20stroke-width%3D%222.5%22%20stroke-dasharray%3D%2215%20650%22%20style%3D%22animation%3Aflow%2013s%20linear%20-8.100000000000001s%20infinite%22/%3E%3Cpath%20d%3D%22M360%2048H312L288%2072V144L336%20192H360%22%20stroke%3D%22%232777aa%22%20opacity%3D%22.56%22%20stroke-width%3D%222.5%22%20stroke-dasharray%3D%2215%20650%22%20style%3D%22animation%3Aflow%2015s%20linear%20-13.5s%20infinite%22/%3E%3Cpath%20d%3D%22M360%20264H312L264%20312H192L168%20336V360%22%20stroke%3D%22%23ef4968%22%20opacity%3D%22.56%22%20stroke-width%3D%222.5%22%20stroke-dasharray%3D%2215%20650%22%20style%3D%22animation%3Aflow%2016s%20linear%20-16.200000000000003s%20infinite%22/%3E%3C/svg%3E") 0 0 / 360px 360px repeat;
+  }
+}
+@media (max-width: 760px) {
+  body { background-attachment: scroll; position: relative; }
+  body::before { position: absolute; }
+}
+
+/* Light pastel panels. Keep the original header, hero and circuit pattern. */
+.card:not(.page-hero) {
+  --light-bg: #e1ecfc;
+  --text: #283952;
+  --text-muted: #505c75;
+  --border: #25477624;
+  color:var(--text);
+  background:linear-gradient(125deg,#f0f6ff,#e4edfc);
+  box-shadow:0 12px 28px #213b691a, inset 0 1px #ffffffa6;
+}
+.card:nth-child(even):not(.page-hero) {background:linear-gradient(125deg,#f6f2ff,#eae7fc)}
+.card.sidebar-card:first-child {background:linear-gradient(130deg,#fff1f5,#f5e9f3)}
+.card .skill-card,.card .module-block,.card .contact-info-item,.card .blog-list li,.card .project-item,.card .social-links a {
+ background:linear-gradient(130deg,#e1efff,#d3e5fc);
+ box-shadow:inset 0 0 0 1px #30518712;
+}
+.card .skill-card:nth-child(2),.card .project-item:nth-child(2),.card .social-links li:nth-child(2) a {background:linear-gradient(125deg,#eee6ff,#dfdcfa)}
+.card .skill-card:nth-child(3),.card .project-item:nth-child(3){background:linear-gradient(125deg,#daf4f3,#d3eaf7)}
+.card .skill-card:nth-child(4),.card .project-item:nth-child(4),.card .social-links li:first-child a {background:linear-gradient(125deg,#ffe8ef,#f7dfea)}
+.card .skill-card:hover,.card .social-links a:hover,.card .project-item:hover{box-shadow:0 6px 16px #193a631a,inset 0 0 0 1px #e9456080;color:#902340}
+.card .timeline-date,.card .tech-tags span,.card .project-badge,.card .contact-info-item a,.card .required {color:#a12646}
+.card .bar{background:#c8d5eb}
+.card .contact-form :is(input:not([type=checkbox]),select,textarea){background:#f5f8ff;color:#233250}
+.card .contact-info-item a{overflow-wrap:anywhere}
+
+/* Home only: cool, low-saturation surfaces */
+.card.sidebar-card:first-child {background:linear-gradient(130deg,#f1f6fc,#e3ecf6)}
+.card .skill-card:nth-child(2),.card .social-links li:nth-child(2) a {background:linear-gradient(125deg,#e7edf9,#dce4f4)}
+.card .skill-card:nth-child(4),.card .social-links li:first-child a {background:linear-gradient(125deg,#eaf1f5,#dce7ef)}
+.card .skill-card:hover,.card .social-links a:hover {color:#12375d;box-shadow:0 6px 16px #193a631a,inset 0 0 0 1px #688fbb}
+
+/* Keep the portrait centred whenever the hero stacks. */
+@media (max-width: 1184px) {
+  .hero { flex-direction: column; align-items: center; text-align: center; gap: 24px; padding: 42px 20px; }
+  .hero-photo { order: -1; margin: 0 auto; padding: 0; z-index: 2; }
+  .hero-photo img { width: clamp(140px, 38vw, 210px); height: auto; aspect-ratio: 1; }
+  .hero-content { width: 100%; min-width: 0; }
+  .hero-title { font-size: clamp(1.85rem, 8vw, 3.3rem); overflow-wrap: anywhere; }
+  .hero-btns { justify-content: center; }
+}
+@media (max-width: 640px) {
+  .hero { padding: 28px 16px 34px; gap: 18px; }
+  .hero-tag { white-space: normal; font-size: .8rem; max-width: 100%; }
+  .hero-sub { font-size: 1rem; line-height: 1.6; }
+  .hero-btns { gap: 10px; }
+  .hero-btns a { padding: 11px 16px; font-size: .92rem; }
+  .card { min-width: 0; overflow-wrap: anywhere; }
+  .skills-grid { grid-template-columns: minmax(0,1fr); }
+  .nav-inner { padding-inline: 8px; }
+  nav ul li a { padding: 8px clamp(7px, 2.4vw, 12px); }
 }
